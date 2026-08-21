@@ -1,0 +1,71 @@
+# =============================================================================
+# Stage 1 — builder
+# Install Python dependencies into an isolated venv so nothing from the build
+# toolchain leaks into the final image.
+# Build context: apps/api
+# =============================================================================
+FROM python:3.11-slim AS builder
+
+WORKDIR /build
+
+# System packages required to compile native extensions (psycopg2, cryptography)
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    libpq-dev \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Poetry
+RUN curl -sSL https://install.python-poetry.org | python3 -
+ENV PATH="/root/.local/bin:$PATH"
+
+# Copy dependency manifests only — allows Docker to cache this layer
+COPY pyproject.toml poetry.lock* ./
+
+# Install production dependencies into /venv (no virtualenv wrapper needed)
+RUN python -m venv /venv \
+    && poetry config virtualenvs.create false \
+    && . /venv/bin/activate \
+    && poetry install --no-interaction --no-ansi --only main --no-root
+
+# =============================================================================
+# Stage 2 — runner
+# Minimal runtime image — no build tools, no Poetry, just what the app needs.
+# =============================================================================
+FROM python:3.11-slim AS runner
+
+# Runtime system packages only
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libpq5 \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Non-root user for security
+RUN groupadd --gid 1001 appgroup \
+    && useradd --uid 1001 --gid appgroup --shell /bin/bash --create-home appuser
+
+WORKDIR /app
+
+# Copy the production venv from the builder stage
+COPY --from=builder /venv /venv
+
+# Activate venv for all subsequent RUN / CMD instructions
+ENV PATH="/venv/bin:$PATH" \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
+
+# Copy application source
+COPY --chown=appuser:appgroup app/ ./app/
+COPY --chown=appuser:appgroup alembic/ ./alembic/
+COPY --chown=appuser:appgroup alembic.ini ./alembic.ini
+COPY --chown=appuser:appgroup worker_main.py ./worker_main.py
+
+USER appuser
+
+EXPOSE 8000
+
+# Liveness probe — the /health endpoint is implemented in app/main.py
+HEALTHCHECK --interval=30s --timeout=10s --start-period=30s --retries=3 \
+    CMD curl -f http://localhost:8000/health || exit 1
+
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "4"]

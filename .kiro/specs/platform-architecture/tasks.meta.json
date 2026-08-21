@@ -1,0 +1,1462 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Initialize project structure and development environment": [
+      {
+        "executionId": "0704a1a8-ad8f-47cf-96da-37a6115059aa",
+        "chatSessionId": "sess_4915202d-addb-4270-8034-fd7c86e9d7e0",
+        "timestamp": 1787106628381
+      },
+      {
+        "executionId": "0704a1a8-ad8f-47cf-96da-37a6115059aa",
+        "chatSessionId": "sess_4915202d-addb-4270-8034-fd7c86e9d7e0",
+        "timestamp": 1787107990069
+      }
+    ],
+    "1.1 Write integration tests for development environment setup": [
+      {
+        "executionId": "3162b1ba-0db9-48bd-a777-3c84b17764cd",
+        "chatSessionId": "sess_3de83417-d188-4fbd-b899-4af9d25bd51d",
+        "timestamp": 1787108146525
+      },
+      {
+        "executionId": "3162b1ba-0db9-48bd-a777-3c84b17764cd",
+        "chatSessionId": "sess_3de83417-d188-4fbd-b899-4af9d25bd51d",
+        "timestamp": 1787108475495
+      }
+    ],
+    "2. Implement database schema and migrations": [
+      {
+        "executionId": "55c03f7b-0d21-4af7-96ce-30099503f66f",
+        "chatSessionId": "sess_3aa92d75-9749-4b69-b2a9-b4ece83b75d3",
+        "timestamp": 1787108781253
+      }
+    ],
+    "2.4 Write property tests for multi-tenancy data isolation": [
+      {
+        "executionId": "e047ed48-a19f-44e0-a559-bf7aa074b42a",
+        "chatSessionId": "sess_ef182490-ed0e-49f1-8e87-be59aa82d604",
+        "timestamp": 1787111581190
+      }
+    ],
+    "3. Checkpoint - Database foundation complete": [
+      {
+        "executionId": "c4995ae9-0c44-46eb-9a10-58a72025c8f0",
+        "chatSessionId": "sess_1d827b96-8576-4d33-842b-6cd332146e06",
+        "timestamp": 1787113797678
+      },
+      {
+        "executionId": "c4995ae9-0c44-46eb-9a10-58a72025c8f0",
+        "chatSessionId": "sess_1d827b96-8576-4d33-842b-6cd332146e06",
+        "timestamp": 1787114083158
+      }
+    ],
+    "4. Implement authentication and authorization system": [
+      {
+        "executionId": "fe23104a-7100-45ee-a92d-543252d5951f",
+        "chatSessionId": "sess_93494dc5-36da-45e2-9056-46b22b366a74",
+        "timestamp": 1787114223174
+      },
+      {
+        "executionId": "fe23104a-7100-45ee-a92d-543252d5951f",
+        "chatSessionId": "sess_93494dc5-36da-45e2-9056-46b22b366a74",
+        "timestamp": 1787114745736
+      }
+    ],
+    "5. Implement business configuration management": [
+      {
+        "executionId": "5bec8e4b-c5e2-4267-afb7-aa469654dbd9",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787115069451
+      },
+      {
+        "executionId": "05b1aee4-1134-410b-9188-94d58a1cfbe3",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787134319566
+      }
+    ],
+    "2.1 Create SQLAlchemy base configuration and database session management": [
+      {
+        "executionId": "b0b25a71-093f-4f8e-84be-4a0c8cf471da",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787115502013
+      },
+      {
+        "executionId": "8313f578-d7ee-4983-aff1-e96de96ef87f",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787119362643
+      }
+    ],
+    "2.2 Define all SQLAlchemy models for core tables": [
+      {
+        "executionId": "a64c7d49-5d2e-46dd-a7a3-3ab482deb1e7",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787115751549
+      },
+      {
+        "executionId": "a64c7d49-5d2e-46dd-a7a3-3ab482deb1e7",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787115937512
+      }
+    ],
+    "2.3 Create Alembic migrations for initial schema": [
+      {
+        "executionId": "a64c7d49-5d2e-46dd-a7a3-3ab482deb1e7",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787115942578
+      },
+      {
+        "executionId": "a64c7d49-5d2e-46dd-a7a3-3ab482deb1e7",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787116380710
+      }
+    ],
+    "4.1 Create JWT authentication infrastructure": [
+      {
+        "executionId": "a64c7d49-5d2e-46dd-a7a3-3ab482deb1e7",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787116387729
+      },
+      {
+        "executionId": "6997370a-5db8-40c4-a82e-e0849ce720f1",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787117623682
+      }
+    ],
+    "4.2 Create Pydantic schemas for authentication": [
+      {
+        "executionId": "a64c7d49-5d2e-46dd-a7a3-3ab482deb1e7",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787116388463
+      },
+      {
+        "executionId": "6997370a-5db8-40c4-a82e-e0849ce720f1",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787117776940
+      }
+    ],
+    "4.3 Implement authentication API endpoints": [
+      {
+        "executionId": "6997370a-5db8-40c4-a82e-e0849ce720f1",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787117783464
+      },
+      {
+        "executionId": "d05adebd-56af-49dd-be38-6865ad4698a7",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787118619194
+      }
+    ],
+    "5.1 Create business service layer": [
+      {
+        "executionId": "6997370a-5db8-40c4-a82e-e0849ce720f1",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787117783990
+      },
+      {
+        "executionId": "8313f578-d7ee-4983-aff1-e96de96ef87f",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787119335885
+      }
+    ],
+    "5.2 Create business API endpoints": [
+      {
+        "executionId": "05b1aee4-1134-410b-9188-94d58a1cfbe3",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787134016168
+      },
+      {
+        "executionId": "05b1aee4-1134-410b-9188-94d58a1cfbe3",
+        "chatSessionId": "sess_5132d428-b218-4be7-a905-f31ae5ee73e3",
+        "timestamp": 1787134319365
+      }
+    ],
+    "4.4 Write unit tests for authentication flows": [
+      {
+        "executionId": "1bf5017c-3e5a-4141-a8cd-25542cc09f63",
+        "chatSessionId": "sess_ffaba382-8ee9-4888-a6d4-3641c8152c8b",
+        "timestamp": 1787134966761
+      },
+      {
+        "executionId": "1bf5017c-3e5a-4141-a8cd-25542cc09f63",
+        "chatSessionId": "sess_ffaba382-8ee9-4888-a6d4-3641c8152c8b",
+        "timestamp": 1787135319866
+      }
+    ],
+    "5.3 Write unit tests for business configuration": [
+      {
+        "executionId": "96037ee0-60dc-48ec-9bd5-252c62d4df32",
+        "chatSessionId": "sess_42ba7e7d-2ab9-4a6f-a5db-da1a141108ef",
+        "timestamp": 1787138014700
+      },
+      {
+        "executionId": "96037ee0-60dc-48ec-9bd5-252c62d4df32",
+        "chatSessionId": "sess_42ba7e7d-2ab9-4a6f-a5db-da1a141108ef",
+        "timestamp": 1787138224049
+      }
+    ],
+    "6. Implement knowledge base document processing": [
+      {
+        "executionId": "39aeeb6f-4ba9-4080-8d1e-dbb544c47982",
+        "chatSessionId": "sess_63c33330-d570-4664-890e-fb2f073b5335",
+        "timestamp": 1787138369398
+      },
+      {
+        "executionId": "341fdc4a-5961-4f4a-a92c-2161620e9ca4",
+        "chatSessionId": "sess_0aac398f-64b4-47f8-8064-30f35e5720e6",
+        "timestamp": 1787152652180
+      }
+    ],
+    "6.1 Create document processor service": [
+      {
+        "executionId": "39aeeb6f-4ba9-4080-8d1e-dbb544c47982",
+        "chatSessionId": "sess_63c33330-d570-4664-890e-fb2f073b5335",
+        "timestamp": 1787138376979
+      },
+      {
+        "executionId": "39aeeb6f-4ba9-4080-8d1e-dbb544c47982",
+        "chatSessionId": "sess_63c33330-d570-4664-890e-fb2f073b5335",
+        "timestamp": 1787138673901
+      }
+    ],
+    "6.2 Implement embedding generation service": [
+      {
+        "executionId": "39aeeb6f-4ba9-4080-8d1e-dbb544c47982",
+        "chatSessionId": "sess_63c33330-d570-4664-890e-fb2f073b5335",
+        "timestamp": 1787138678805
+      },
+      {
+        "executionId": "341fdc4a-5961-4f4a-a92c-2161620e9ca4",
+        "chatSessionId": "sess_0aac398f-64b4-47f8-8064-30f35e5720e6",
+        "timestamp": 1787152647323
+      }
+    ],
+    "6.3 Create knowledge base API endpoints": [
+      {
+        "executionId": "365ddf8f-40f5-4915-8460-091d8517bccf",
+        "chatSessionId": "sess_63c33330-d570-4664-890e-fb2f073b5335",
+        "timestamp": 1787138879983
+      },
+      {
+        "executionId": "341fdc4a-5961-4f4a-a92c-2161620e9ca4",
+        "chatSessionId": "sess_0aac398f-64b4-47f8-8064-30f35e5720e6",
+        "timestamp": 1787152652067
+      }
+    ],
+    "7. Checkpoint - Knowledge base ingestion complete": [
+      {
+        "executionId": "640c12c9-8f26-4354-bc02-41fdba11a9a7",
+        "chatSessionId": "sess_2785ffba-4000-466f-9181-9b568ee5d111",
+        "timestamp": 1787142072588
+      }
+    ],
+    "8. Implement RAG retrieval system": [
+      {
+        "executionId": "2aae139c-169a-4ec4-9415-4467b5070158",
+        "chatSessionId": "sess_b5e8bf06-316b-4bf1-998b-20ad6121d6cf",
+        "timestamp": 1787143020166
+      },
+      {
+        "executionId": "2aae139c-169a-4ec4-9415-4467b5070158",
+        "chatSessionId": "sess_b5e8bf06-316b-4bf1-998b-20ad6121d6cf",
+        "timestamp": 1787143408804
+      }
+    ],
+    "8.1 Create vector similarity search service": [
+      {
+        "executionId": "e2a7b3a2-a97e-4a02-a1df-54a45fc90468",
+        "chatSessionId": "sess_4b8d2bc0-0b5a-463d-843a-a28ba3e30230",
+        "timestamp": 1787143771979
+      },
+      {
+        "executionId": "e2a7b3a2-a97e-4a02-a1df-54a45fc90468",
+        "chatSessionId": "sess_4b8d2bc0-0b5a-463d-843a-a28ba3e30230",
+        "timestamp": 1787144057329
+      }
+    ],
+    "8.2 Create knowledge retrieval API and integration": [
+      {
+        "executionId": "24e24eed-7390-4d9d-83a3-211bcf492627",
+        "chatSessionId": "sess_147de8f6-4f43-46e4-b551-63042fa87331",
+        "timestamp": 1787144087423
+      },
+      {
+        "executionId": "23e6225f-98bf-4e46-9ad7-cebd76350806",
+        "chatSessionId": "sess_147de8f6-4f43-46e4-b551-63042fa87331",
+        "timestamp": 1787144830058
+      }
+    ],
+    "8.3 Write property tests for RAG tenant isolation": [
+      {
+        "executionId": "24083f6e-cb1e-437e-be9f-039abf40ed45",
+        "chatSessionId": "sess_cc4cc7b2-ed7e-4019-8cb3-2d67401939f2",
+        "timestamp": 1787145204930
+      }
+    ],
+    "9.1 Create conversation service layer": [
+      {
+        "executionId": "73b9aa28-d25d-49ca-b69d-eb3b6846712a",
+        "chatSessionId": "sess_cc4cc7b2-ed7e-4019-8cb3-2d67401939f2",
+        "timestamp": 1787147375067
+      },
+      {
+        "executionId": "285ab2f4-656e-4535-a85a-f87f419e1db3",
+        "chatSessionId": "sess_cc4cc7b2-ed7e-4019-8cb3-2d67401939f2",
+        "timestamp": 1787148060662
+      }
+    ],
+    "9.2 Create message service layer": [
+      {
+        "executionId": "285ab2f4-656e-4535-a85a-f87f419e1db3",
+        "chatSessionId": "sess_cc4cc7b2-ed7e-4019-8cb3-2d67401939f2",
+        "timestamp": 1787148073365
+      },
+      {
+        "executionId": "285ab2f4-656e-4535-a85a-f87f419e1db3",
+        "chatSessionId": "sess_cc4cc7b2-ed7e-4019-8cb3-2d67401939f2",
+        "timestamp": 1787148522485
+      }
+    ],
+    "9.3 Create conversation and message API endpoints": [
+      {
+        "executionId": "285ab2f4-656e-4535-a85a-f87f419e1db3",
+        "chatSessionId": "sess_cc4cc7b2-ed7e-4019-8cb3-2d67401939f2",
+        "timestamp": 1787148530232
+      }
+    ],
+    "10. Implement lead management system": [
+      {
+        "executionId": "f81be8e6-b68a-4950-ae03-58326c28fda6",
+        "chatSessionId": "sess_0dc6f40f-25f5-4056-9dd3-5d8562f19bfa",
+        "timestamp": 1787149014155
+      },
+      {
+        "executionId": "f81be8e6-b68a-4950-ae03-58326c28fda6",
+        "chatSessionId": "sess_0dc6f40f-25f5-4056-9dd3-5d8562f19bfa",
+        "timestamp": 1787149642393
+      }
+    ],
+    "11. Implement appointment management system": [
+      {
+        "executionId": "2c32546a-fe08-48a7-a7d6-246201a16111",
+        "chatSessionId": "sess_45917ed3-9769-433a-9b70-57d8fe0a3423",
+        "timestamp": 1787149711789
+      },
+      {
+        "executionId": "e38fb5f1-c7ba-4712-82b0-ccf475f7e77e",
+        "chatSessionId": "sess_d74fe0a9-7b42-4e59-9ad5-efd01eee0033",
+        "timestamp": 1787170537261
+      }
+    ],
+    "11.1 Create appointment service layer": [
+      {
+        "executionId": "46743d5f-fe7c-4851-8dcf-3ba44a565924",
+        "chatSessionId": "sess_45917ed3-9769-433a-9b70-57d8fe0a3423",
+        "timestamp": 1787150247291
+      },
+      {
+        "executionId": "821860bb-fed6-45c1-b827-41eb6c7d2ac9",
+        "chatSessionId": "sess_d1ae500e-ea10-41d2-a304-577a5030dc6d",
+        "timestamp": 1787162339937
+      },
+      {
+        "executionId": "821860bb-fed6-45c1-b827-41eb6c7d2ac9",
+        "chatSessionId": "sess_d1ae500e-ea10-41d2-a304-577a5030dc6d",
+        "timestamp": 1787162347970
+      }
+    ],
+    "10.1 Create lead service layer": [
+      {
+        "executionId": "a8a68407-2b09-4bea-a2f6-2861b2ccaa46",
+        "chatSessionId": "sess_f2bbfa5c-0c4d-40fa-af19-9e90ffb84bcb",
+        "timestamp": 1787153266764
+      },
+      {
+        "executionId": "a8a68407-2b09-4bea-a2f6-2861b2ccaa46",
+        "chatSessionId": "sess_f2bbfa5c-0c4d-40fa-af19-9e90ffb84bcb",
+        "timestamp": 1787153415954
+      }
+    ],
+    "10.3 Write unit tests for lead management": [
+      {
+        "executionId": "bb35cbe4-04ff-4cf9-8791-e076b05bf517",
+        "chatSessionId": "sess_c8f654aa-0256-4ad7-bd43-a2149f2d7cef",
+        "timestamp": 1787153876402
+      },
+      {
+        "executionId": "bb35cbe4-04ff-4cf9-8791-e076b05bf517",
+        "chatSessionId": "sess_c8f654aa-0256-4ad7-bd43-a2149f2d7cef",
+        "timestamp": 1787154343509
+      }
+    ],
+    "9.4 Write unit tests for conversation management": [
+      {
+        "executionId": "27f0c5b8-fe0c-4083-99c3-99b6bf828953",
+        "chatSessionId": "sess_dd25c139-a4b1-4f02-9b9f-404e27eb76e7",
+        "timestamp": 1787155383823
+      },
+      {
+        "executionId": "27f0c5b8-fe0c-4083-99c3-99b6bf828953",
+        "chatSessionId": "sess_dd25c139-a4b1-4f02-9b9f-404e27eb76e7",
+        "timestamp": 1787155764940
+      }
+    ],
+    "9. Implement conversation and message management": [
+      {
+        "executionId": "27f0c5b8-fe0c-4083-99c3-99b6bf828953",
+        "chatSessionId": "sess_dd25c139-a4b1-4f02-9b9f-404e27eb76e7",
+        "timestamp": 1787155765024
+      }
+    ],
+    "8.4 Write property tests for embedding round-trip consistency": [
+      {
+        "executionId": "b7772dab-197e-49d7-9615-3c65b749639e",
+        "chatSessionId": "sess_622dbfda-f656-496a-bfeb-7b9301d4f98f",
+        "timestamp": 1787155997126
+      },
+      {
+        "executionId": "b7772dab-197e-49d7-9615-3c65b749639e",
+        "chatSessionId": "sess_622dbfda-f656-496a-bfeb-7b9301d4f98f",
+        "timestamp": 1787156393801
+      }
+    ],
+    "6.4 Write unit tests for document processing": [
+      {
+        "executionId": "3c6d4e87-1381-4a43-ac64-e65454d2e607",
+        "chatSessionId": "sess_7b2e070c-a372-4556-bd6d-d180aab478c1",
+        "timestamp": 1787156446168
+      },
+      {
+        "executionId": "3c6d4e87-1381-4a43-ac64-e65454d2e607",
+        "chatSessionId": "sess_7b2e070c-a372-4556-bd6d-d180aab478c1",
+        "timestamp": 1787156766908
+      }
+    ],
+    "11.2 Create appointment API endpoints": [
+      {
+        "executionId": "56c5e965-69d9-450b-a0e5-e66757e654ee",
+        "chatSessionId": "sess_aa704c4d-037c-4206-ade9-d8b42e86c845",
+        "timestamp": 1787160527111
+      },
+      {
+        "executionId": "56c5e965-69d9-450b-a0e5-e66757e654ee",
+        "chatSessionId": "sess_aa704c4d-037c-4206-ade9-d8b42e86c845",
+        "timestamp": 1787160699678
+      }
+    ],
+    "11.3 Write unit tests for appointment management": [
+      {
+        "executionId": "2e5e8590-8e4e-447d-b00f-7586c944bcf8",
+        "chatSessionId": "sess_d1ae500e-ea10-41d2-a304-577a5030dc6d",
+        "timestamp": 1787160972472
+      },
+      {
+        "executionId": "e38fb5f1-c7ba-4712-82b0-ccf475f7e77e",
+        "chatSessionId": "sess_d74fe0a9-7b42-4e59-9ad5-efd01eee0033",
+        "timestamp": 1787170377253
+      },
+      {
+        "executionId": "e38fb5f1-c7ba-4712-82b0-ccf475f7e77e",
+        "chatSessionId": "sess_d74fe0a9-7b42-4e59-9ad5-efd01eee0033",
+        "timestamp": 1787170537186
+      }
+    ],
+    "10.2 Create lead API endpoints": [
+      {
+        "executionId": "821860bb-fed6-45c1-b827-41eb6c7d2ac9",
+        "chatSessionId": "sess_d1ae500e-ea10-41d2-a304-577a5030dc6d",
+        "timestamp": 1787162111374
+      },
+      {
+        "executionId": "821860bb-fed6-45c1-b827-41eb6c7d2ac9",
+        "chatSessionId": "sess_d1ae500e-ea10-41d2-a304-577a5030dc6d",
+        "timestamp": 1787162334719
+      }
+    ],
+    "13.1 Create WhatsApp API client service": [
+      {
+        "executionId": "821860bb-fed6-45c1-b827-41eb6c7d2ac9",
+        "chatSessionId": "sess_d1ae500e-ea10-41d2-a304-577a5030dc6d",
+        "timestamp": 1787162354927
+      },
+      {
+        "executionId": "4d3f6cc5-746a-4999-ace1-481f69fdd2f9",
+        "chatSessionId": "sess_5859ac33-bc18-49dd-95ae-b12b258cd36a",
+        "timestamp": 1787165844839
+      }
+    ],
+    "12. Checkpoint - Core data management complete": [
+      {
+        "executionId": "226f6c43-ae64-453f-9641-31ec073c497a",
+        "chatSessionId": "sess_9a35e13d-9235-4d62-8e38-61a65c5239d8",
+        "timestamp": 1787163558471
+      }
+    ],
+    "13. Implement WhatsApp Business Platform integration": [
+      {
+        "executionId": "4d3f6cc5-746a-4999-ace1-481f69fdd2f9",
+        "chatSessionId": "sess_5859ac33-bc18-49dd-95ae-b12b258cd36a",
+        "timestamp": 1787164340823
+      },
+      {
+        "executionId": "4d3f6cc5-746a-4999-ace1-481f69fdd2f9",
+        "chatSessionId": "sess_5859ac33-bc18-49dd-95ae-b12b258cd36a",
+        "timestamp": 1787168100559
+      }
+    ],
+    "13.2 Create WhatsApp webhook handler": [
+      {
+        "executionId": "4d3f6cc5-746a-4999-ace1-481f69fdd2f9",
+        "chatSessionId": "sess_5859ac33-bc18-49dd-95ae-b12b258cd36a",
+        "timestamp": 1787165849396
+      },
+      {
+        "executionId": "4d3f6cc5-746a-4999-ace1-481f69fdd2f9",
+        "chatSessionId": "sess_5859ac33-bc18-49dd-95ae-b12b258cd36a",
+        "timestamp": 1787167586384
+      }
+    ],
+    "13.3 Create WhatsApp webhook endpoint": [
+      {
+        "executionId": "4d3f6cc5-746a-4999-ace1-481f69fdd2f9",
+        "chatSessionId": "sess_5859ac33-bc18-49dd-95ae-b12b258cd36a",
+        "timestamp": 1787167591774
+      },
+      {
+        "executionId": "4d3f6cc5-746a-4999-ace1-481f69fdd2f9",
+        "chatSessionId": "sess_5859ac33-bc18-49dd-95ae-b12b258cd36a",
+        "timestamp": 1787168100445
+      }
+    ],
+    "13.4 Write integration tests for WhatsApp service": [
+      {
+        "executionId": "959bc6a7-65b0-47f9-94f7-e9f8834595bb",
+        "chatSessionId": "sess_14ba7c7d-ba8f-4c20-8ae4-cba510304dea",
+        "timestamp": 1787168146030
+      },
+      {
+        "executionId": "959bc6a7-65b0-47f9-94f7-e9f8834595bb",
+        "chatSessionId": "sess_14ba7c7d-ba8f-4c20-8ae4-cba510304dea",
+        "timestamp": 1787168970466
+      }
+    ],
+    "14. Implement Google Calendar integration": [
+      {
+        "executionId": "6445f0b3-e82f-43dd-86e5-68dbac667fcf",
+        "chatSessionId": "sess_8d016112-bc7e-425b-90bd-d41cf21ef48e",
+        "timestamp": 1787169298051
+      },
+      {
+        "executionId": "a58b4908-3f74-4709-96a0-f7ba8d6f088e",
+        "chatSessionId": "sess_71c07317-1223-4aff-8eda-24d7280e1ea9",
+        "timestamp": 1787169491272
+      },
+      {
+        "executionId": "0976bd55-746f-44f0-bb13-7638bb1ee8cc",
+        "chatSessionId": "sess_5ab0e32c-e5d2-409c-8c0b-691a7793c8a9",
+        "timestamp": 1787183838007
+      }
+    ],
+    "15.1 Create conversation state management": [
+      {
+        "executionId": "ccb19347-a5ab-497c-9f07-3edd3b2d0483",
+        "chatSessionId": "sess_4b7059bb-2856-45b1-be59-187ee4505b72",
+        "timestamp": 1787170600713
+      },
+      {
+        "executionId": "ccb19347-a5ab-497c-9f07-3edd3b2d0483",
+        "chatSessionId": "sess_4b7059bb-2856-45b1-be59-187ee4505b72",
+        "timestamp": 1787171238447
+      }
+    ],
+    "15.2 Create OpenAI API client service": [
+      {
+        "executionId": "767e23cf-b1ec-4df0-bd73-cf8934decd83",
+        "chatSessionId": "sess_402b4a4c-861e-4ebe-8376-6800ae2349df",
+        "timestamp": 1787171330866
+      },
+      {
+        "executionId": "2d324701-0f7c-4255-989d-048aaf861a39",
+        "chatSessionId": "sess_402b4a4c-861e-4ebe-8376-6800ae2349df",
+        "timestamp": 1787174860118
+      }
+    ],
+    "15.3 Implement question answering workflow with LangGraph": [
+      {
+        "executionId": "753edd49-b0d5-4286-be52-89bec00a937c",
+        "chatSessionId": "sess_fe62d49a-07fb-45f2-a349-bd0a0115d2bd",
+        "timestamp": 1787174921575
+      },
+      {
+        "executionId": "234f7db3-b886-4b3e-a909-6b74adfa97cd",
+        "chatSessionId": "sess_c381135f-aff4-47c3-b872-b69c90150e97",
+        "timestamp": 1787185434052
+      },
+      {
+        "executionId": "234f7db3-b886-4b3e-a909-6b74adfa97cd",
+        "chatSessionId": "sess_c381135f-aff4-47c3-b872-b69c90150e97",
+        "timestamp": 1787186130465
+      }
+    ],
+    "14.1 Create Google Calendar API client service": [
+      {
+        "executionId": "d4337aa6-713b-4bbb-9f01-7301517f46ac",
+        "chatSessionId": "sess_24c146b0-8a6f-4db7-af10-278ab1af04ab",
+        "timestamp": 1787182630026
+      },
+      {
+        "executionId": "d4337aa6-713b-4bbb-9f01-7301517f46ac",
+        "chatSessionId": "sess_24c146b0-8a6f-4db7-af10-278ab1af04ab",
+        "timestamp": 1787182852982
+      }
+    ],
+    "14.2 Create calendar connection endpoints": [
+      {
+        "executionId": "0976bd55-746f-44f0-bb13-7638bb1ee8cc",
+        "chatSessionId": "sess_5ab0e32c-e5d2-409c-8c0b-691a7793c8a9",
+        "timestamp": 1787182896430
+      },
+      {
+        "executionId": "0976bd55-746f-44f0-bb13-7638bb1ee8cc",
+        "chatSessionId": "sess_5ab0e32c-e5d2-409c-8c0b-691a7793c8a9",
+        "timestamp": 1787183837940
+      }
+    ],
+    "14.3 Write integration tests for calendar service": [
+      {
+        "executionId": "5c75e200-2b8a-42e0-8cb9-4376c499755a",
+        "chatSessionId": "sess_7539f9ff-e8fa-4e02-ae31-e36f5655aece",
+        "timestamp": 1787184000893
+      },
+      {
+        "executionId": "8f822e9c-3288-4820-9b4c-ef52ae7d4462",
+        "chatSessionId": "sess_84eb3936-9def-430d-847a-abf04c92441f",
+        "timestamp": 1787184441188
+      },
+      {
+        "executionId": "dc092819-6dab-434e-997a-2019beb96d39",
+        "chatSessionId": "sess_75f1dd59-22f2-4631-921a-739efce7b645",
+        "timestamp": 1787184463999
+      },
+      {
+        "executionId": "85bdf973-89cb-4bd8-a94f-46723a6becc4",
+        "chatSessionId": "sess_7f3f72a3-d0fe-4c96-9c48-390569546df2",
+        "timestamp": 1787190860233
+      },
+      {
+        "executionId": "85bdf973-89cb-4bd8-a94f-46723a6becc4",
+        "chatSessionId": "sess_7f3f72a3-d0fe-4c96-9c48-390569546df2",
+        "timestamp": 1787191949052
+      }
+    ],
+    "15.4 Implement lead qualification workflow": [
+      {
+        "executionId": "fb6aee1c-dc1a-4982-9e52-b7609131aba2",
+        "chatSessionId": "sess_26f26641-1c3c-4869-8b62-185384b2efbf",
+        "timestamp": 1787186269306
+      },
+      {
+        "executionId": "fb6aee1c-dc1a-4982-9e52-b7609131aba2",
+        "chatSessionId": "sess_26f26641-1c3c-4869-8b62-185384b2efbf",
+        "timestamp": 1787186630182
+      }
+    ],
+    "15.5 Implement appointment booking workflow": [
+      {
+        "executionId": "6cde336d-6ae3-4169-a775-ac8baedf4207",
+        "chatSessionId": "sess_d4f02175-0f22-4ba5-85ed-606dfd17bc75",
+        "timestamp": 1787186819317
+      },
+      {
+        "executionId": "6cde336d-6ae3-4169-a775-ac8baedf4207",
+        "chatSessionId": "sess_d4f02175-0f22-4ba5-85ed-606dfd17bc75",
+        "timestamp": 1787187666192
+      }
+    ],
+    "15.6 Create AI orchestrator entry point": [
+      {
+        "executionId": "f6df3b36-a007-491d-9d33-dc95b69b3520",
+        "chatSessionId": "sess_f5ef0bc8-72ef-4684-9cb5-fd212146eb9c",
+        "timestamp": 1787188262567
+      },
+      {
+        "executionId": "f6df3b36-a007-491d-9d33-dc95b69b3520",
+        "chatSessionId": "sess_f5ef0bc8-72ef-4684-9cb5-fd212146eb9c",
+        "timestamp": 1787189339868
+      }
+    ],
+    "15. Implement AI orchestration with LangGraph": [
+      {
+        "executionId": "f6df3b36-a007-491d-9d33-dc95b69b3520",
+        "chatSessionId": "sess_f5ef0bc8-72ef-4684-9cb5-fd212146eb9c",
+        "timestamp": 1787189339974
+      }
+    ],
+    "15.7 Write unit tests for AI workflows": [
+      {
+        "executionId": "9ba19942-63c0-4ebb-a67e-b66a17f4911b",
+        "chatSessionId": "sess_bd1c11dc-a6a7-4073-b253-84acc1fd3fda",
+        "timestamp": 1787191986799
+      },
+      {
+        "executionId": "65557889-4f31-4471-8cc7-2fd0c1ff96d3",
+        "chatSessionId": "sess_2b8dfa47-8955-415a-b3d0-a2c2609d3c94",
+        "timestamp": 1787196851798
+      },
+      {
+        "executionId": "65557889-4f31-4471-8cc7-2fd0c1ff96d3",
+        "chatSessionId": "sess_2b8dfa47-8955-415a-b3d0-a2c2609d3c94",
+        "timestamp": 1787197093576
+      }
+    ],
+    "16. Checkpoint - AI orchestration complete": [
+      {
+        "executionId": "f0d72308-4f4a-4aaa-94bc-89c4d33f6214",
+        "chatSessionId": "sess_9441f357-b898-43ff-828b-6c2951e29783",
+        "timestamp": 1787197483680
+      },
+      {
+        "executionId": "f0d72308-4f4a-4aaa-94bc-89c4d33f6214",
+        "chatSessionId": "sess_9441f357-b898-43ff-828b-6c2951e29783",
+        "timestamp": 1787199429306
+      }
+    ],
+    "17.1 Create handover detection logic": [
+      {
+        "executionId": "1013b676-646c-4314-ad4a-42bde188d5be",
+        "chatSessionId": "sess_ec364dc1-e3c9-4b56-b471-3e885f4a09ca",
+        "timestamp": 1787199477992
+      },
+      {
+        "executionId": "1013b676-646c-4314-ad4a-42bde188d5be",
+        "chatSessionId": "sess_ec364dc1-e3c9-4b56-b471-3e885f4a09ca",
+        "timestamp": 1787199686433
+      }
+    ],
+    "17.2 Integrate handover into workflows": [
+      {
+        "executionId": "8110bd00-788f-4178-be39-48ab82858198",
+        "chatSessionId": "sess_61992f2e-6663-4097-b9b2-cb6173d24e4a",
+        "timestamp": 1787199877136
+      },
+      {
+        "executionId": "8110bd00-788f-4178-be39-48ab82858198",
+        "chatSessionId": "sess_61992f2e-6663-4097-b9b2-cb6173d24e4a",
+        "timestamp": 1787203704247
+      }
+    ],
+    "17.3 Add handover metrics tracking": [
+      {
+        "executionId": "c04d41a6-f239-4d58-8e8b-7a0be18eeacd",
+        "chatSessionId": "sess_392d1b0e-f454-4b5a-8f62-020308e61e10",
+        "timestamp": 1787217892542
+      },
+      {
+        "executionId": "f78d3646-f93f-482e-9ea7-eb5ca890da20",
+        "chatSessionId": "sess_0ff4b679-73bd-4db7-979f-97412ff90a46",
+        "timestamp": 1787235285405
+      }
+    ],
+    "17.4 Write unit tests for handover detection": [
+      {
+        "executionId": "9c72b62d-0ed5-4c3f-8d15-384ea70487ef",
+        "chatSessionId": "sess_541c872a-4117-4adf-b86a-8357e54718d7",
+        "timestamp": 1787224192274
+      },
+      {
+        "executionId": "9c72b62d-0ed5-4c3f-8d15-384ea70487ef",
+        "chatSessionId": "sess_541c872a-4117-4adf-b86a-8357e54718d7",
+        "timestamp": 1787224256583
+      }
+    ],
+    "18.1 Create comprehensive Pydantic schemas": [
+      {
+        "executionId": "1cc58892-1636-4510-a995-153db375845a",
+        "chatSessionId": "sess_b618e0cd-3752-4e57-a647-4417c46c3b0e",
+        "timestamp": 1787224629878
+      },
+      {
+        "executionId": "1cc58892-1636-4510-a995-153db375845a",
+        "chatSessionId": "sess_b618e0cd-3752-4e57-a647-4417c46c3b0e",
+        "timestamp": 1787226574411
+      }
+    ],
+    "18.2 Implement standardized error responses": [
+      {
+        "executionId": "b12be80e-d4ed-4a06-a16f-74c07cf9ef27",
+        "chatSessionId": "sess_d2e2df12-eb07-44c7-8a73-74df98ecb388",
+        "timestamp": 1787226956139
+      },
+      {
+        "executionId": "b12be80e-d4ed-4a06-a16f-74c07cf9ef27",
+        "chatSessionId": "sess_d2e2df12-eb07-44c7-8a73-74df98ecb388",
+        "timestamp": 1787227650552
+      }
+    ],
+    "18.3 Add timeout and retry handling": [
+      {
+        "executionId": "b54657da-29cf-4512-8d38-3538bca9fc4c",
+        "chatSessionId": "sess_4f972a00-da86-4694-8ce6-445a3879fb1a",
+        "timestamp": 1787227817829
+      },
+      {
+        "executionId": "b54657da-29cf-4512-8d38-3538bca9fc4c",
+        "chatSessionId": "sess_4f972a00-da86-4694-8ce6-445a3879fb1a",
+        "timestamp": 1787228796006
+      }
+    ],
+    "18. Implement API request validation and error handling": [
+      {
+        "executionId": "b54657da-29cf-4512-8d38-3538bca9fc4c",
+        "chatSessionId": "sess_4f972a00-da86-4694-8ce6-445a3879fb1a",
+        "timestamp": 1787228796129
+      }
+    ],
+    "19.1 Set up Next.js project structure": [
+      {
+        "executionId": "bd19be8d-ff42-4caf-8ee1-9a0db41f50f9",
+        "chatSessionId": "sess_bfbed26b-39af-4811-a00d-29225065f445",
+        "timestamp": 1787229866689
+      },
+      {
+        "executionId": "7aadd55d-258f-4f83-a585-3dc73f34f801",
+        "chatSessionId": "sess_3cf06726-60da-453c-b051-535df82174c4",
+        "timestamp": 1787232764885
+      }
+    ],
+    "19.2 Create API client and authentication utilities": [
+      {
+        "executionId": "7aadd55d-258f-4f83-a585-3dc73f34f801",
+        "chatSessionId": "sess_3cf06726-60da-453c-b051-535df82174c4",
+        "timestamp": 1787232768961
+      },
+      {
+        "executionId": "7aadd55d-258f-4f83-a585-3dc73f34f801",
+        "chatSessionId": "sess_3cf06726-60da-453c-b051-535df82174c4",
+        "timestamp": 1787233006225
+      }
+    ],
+    "19.3 Implement authentication pages": [
+      {
+        "executionId": "7aadd55d-258f-4f83-a585-3dc73f34f801",
+        "chatSessionId": "sess_3cf06726-60da-453c-b051-535df82174c4",
+        "timestamp": 1787233010542
+      },
+      {
+        "executionId": "7aadd55d-258f-4f83-a585-3dc73f34f801",
+        "chatSessionId": "sess_3cf06726-60da-453c-b051-535df82174c4",
+        "timestamp": 1787233218197
+      }
+    ],
+    "19. Implement frontend Next.js dashboard foundation": [
+      {
+        "executionId": "7aadd55d-258f-4f83-a585-3dc73f34f801",
+        "chatSessionId": "sess_3cf06726-60da-453c-b051-535df82174c4",
+        "timestamp": 1787233218269
+      }
+    ],
+    "19.4 Write integration tests for authentication flow": [
+      {
+        "executionId": "3eb5c2b3-d04f-47f9-88e6-012ed08d9817",
+        "chatSessionId": "sess_659cbf17-5d5c-4de9-ad9b-c14db8c1a98b",
+        "timestamp": 1787233519810
+      },
+      {
+        "executionId": "3eb5c2b3-d04f-47f9-88e6-012ed08d9817",
+        "chatSessionId": "sess_659cbf17-5d5c-4de9-ad9b-c14db8c1a98b",
+        "timestamp": 1787234255290
+      }
+    ],
+    "17. Implement human handover detection and management": [
+      {
+        "executionId": "f78d3646-f93f-482e-9ea7-eb5ca890da20",
+        "chatSessionId": "sess_0ff4b679-73bd-4db7-979f-97412ff90a46",
+        "timestamp": 1787235285484
+      }
+    ],
+    "20.1 Create conversations list page": [
+      {
+        "executionId": "06bd21b9-522e-4cbf-9a78-3aec18c63aee",
+        "chatSessionId": "sess_e9c0fc0b-ecba-497e-9843-558da3573347",
+        "timestamp": 1787235403864
+      },
+      {
+        "executionId": "06bd21b9-522e-4cbf-9a78-3aec18c63aee",
+        "chatSessionId": "sess_e9c0fc0b-ecba-497e-9843-558da3573347",
+        "timestamp": 1787235894209
+      }
+    ],
+    "20.2 Create conversation detail view": [
+      {
+        "executionId": "06bd21b9-522e-4cbf-9a78-3aec18c63aee",
+        "chatSessionId": "sess_e9c0fc0b-ecba-497e-9843-558da3573347",
+        "timestamp": 1787235899576
+      },
+      {
+        "executionId": "06bd21b9-522e-4cbf-9a78-3aec18c63aee",
+        "chatSessionId": "sess_e9c0fc0b-ecba-497e-9843-558da3573347",
+        "timestamp": 1787235904340
+      }
+    ],
+    "20.3 Add human response interface": [
+      {
+        "executionId": "06bd21b9-522e-4cbf-9a78-3aec18c63aee",
+        "chatSessionId": "sess_e9c0fc0b-ecba-497e-9843-558da3573347",
+        "timestamp": 1787235908716
+      },
+      {
+        "executionId": "06bd21b9-522e-4cbf-9a78-3aec18c63aee",
+        "chatSessionId": "sess_e9c0fc0b-ecba-497e-9843-558da3573347",
+        "timestamp": 1787235915537
+      }
+    ],
+    "20. Implement dashboard conversation monitoring UI": [
+      {
+        "executionId": "06bd21b9-522e-4cbf-9a78-3aec18c63aee",
+        "chatSessionId": "sess_e9c0fc0b-ecba-497e-9843-558da3573347",
+        "timestamp": 1787235915674
+      }
+    ],
+    "21.1 Create leads list page": [
+      {
+        "executionId": "8c08101e-5139-4f52-b852-f0e62c730c2b",
+        "chatSessionId": "sess_3468cc59-4e00-477a-9ba1-3c29a0acdc5b",
+        "timestamp": 1787236188998
+      },
+      {
+        "executionId": "8c08101e-5139-4f52-b852-f0e62c730c2b",
+        "chatSessionId": "sess_3468cc59-4e00-477a-9ba1-3c29a0acdc5b",
+        "timestamp": 1787236605256
+      }
+    ],
+    "21.2 Create lead detail and edit view": [
+      {
+        "executionId": "8c08101e-5139-4f52-b852-f0e62c730c2b",
+        "chatSessionId": "sess_3468cc59-4e00-477a-9ba1-3c29a0acdc5b",
+        "timestamp": 1787236189853
+      },
+      {
+        "executionId": "8c08101e-5139-4f52-b852-f0e62c730c2b",
+        "chatSessionId": "sess_3468cc59-4e00-477a-9ba1-3c29a0acdc5b",
+        "timestamp": 1787236605995
+      }
+    ],
+    "21. Implement dashboard lead management UI": [
+      {
+        "executionId": "8c08101e-5139-4f52-b852-f0e62c730c2b",
+        "chatSessionId": "sess_3468cc59-4e00-477a-9ba1-3c29a0acdc5b",
+        "timestamp": 1787236606055
+      }
+    ],
+    "22.1 Create appointments list page": [
+      {
+        "executionId": "451e50f9-9f0f-4021-bcc1-d7134bdc1f88",
+        "chatSessionId": "sess_252098bf-7f89-4cfd-a7c0-9c38aa4fcc24",
+        "timestamp": 1787236709212
+      },
+      {
+        "executionId": "451e50f9-9f0f-4021-bcc1-d7134bdc1f88",
+        "chatSessionId": "sess_252098bf-7f89-4cfd-a7c0-9c38aa4fcc24",
+        "timestamp": 1787238336687
+      }
+    ],
+    "22.2 Create appointment detail and management view": [
+      {
+        "executionId": "451e50f9-9f0f-4021-bcc1-d7134bdc1f88",
+        "chatSessionId": "sess_252098bf-7f89-4cfd-a7c0-9c38aa4fcc24",
+        "timestamp": 1787236713504
+      },
+      {
+        "executionId": "451e50f9-9f0f-4021-bcc1-d7134bdc1f88",
+        "chatSessionId": "sess_252098bf-7f89-4cfd-a7c0-9c38aa4fcc24",
+        "timestamp": 1787238342380
+      }
+    ],
+    "22. Implement dashboard appointment management UI": [
+      {
+        "executionId": "451e50f9-9f0f-4021-bcc1-d7134bdc1f88",
+        "chatSessionId": "sess_252098bf-7f89-4cfd-a7c0-9c38aa4fcc24",
+        "timestamp": 1787238342500
+      }
+    ],
+    "23.1 Create knowledge base page": [
+      {
+        "executionId": "ba77c401-cb04-4c0f-aece-a1d81c817fe0",
+        "chatSessionId": "sess_301d3c40-e390-4602-8cf3-ebf3097eef71",
+        "timestamp": 1787238463430
+      },
+      {
+        "executionId": "ba77c401-cb04-4c0f-aece-a1d81c817fe0",
+        "chatSessionId": "sess_301d3c40-e390-4602-8cf3-ebf3097eef71",
+        "timestamp": 1787238834207
+      }
+    ],
+    "23.2 Add knowledge search testing interface": [
+      {
+        "executionId": "01467137-9a2b-4ee2-a2bb-f49409d0dba7",
+        "chatSessionId": "sess_d782855d-0975-445a-9ce6-4e69e549b363",
+        "timestamp": 1787239963901
+      },
+      {
+        "executionId": "01467137-9a2b-4ee2-a2bb-f49409d0dba7",
+        "chatSessionId": "sess_d782855d-0975-445a-9ce6-4e69e549b363",
+        "timestamp": 1787240238541
+      }
+    ],
+    "23. Implement dashboard knowledge base management UI": [
+      {
+        "executionId": "01467137-9a2b-4ee2-a2bb-f49409d0dba7",
+        "chatSessionId": "sess_d782855d-0975-445a-9ce6-4e69e549b363",
+        "timestamp": 1787240238646
+      }
+    ],
+    "24.1 Create business settings page": [
+      {
+        "executionId": "94a28a68-b5c5-4936-a4bb-b6b2e82d57ac",
+        "chatSessionId": "sess_d2c01ca2-16b8-41a2-a17a-fa9314bfa41e",
+        "timestamp": 1787240338919
+      },
+      {
+        "executionId": "94a28a68-b5c5-4936-a4bb-b6b2e82d57ac",
+        "chatSessionId": "sess_d2c01ca2-16b8-41a2-a17a-fa9314bfa41e",
+        "timestamp": 1787241120411
+      }
+    ],
+    "24.2 Add external service connection UI": [
+      {
+        "executionId": "94a28a68-b5c5-4936-a4bb-b6b2e82d57ac",
+        "chatSessionId": "sess_d2c01ca2-16b8-41a2-a17a-fa9314bfa41e",
+        "timestamp": 1787241128061
+      },
+      {
+        "executionId": "94a28a68-b5c5-4936-a4bb-b6b2e82d57ac",
+        "chatSessionId": "sess_d2c01ca2-16b8-41a2-a17a-fa9314bfa41e",
+        "timestamp": 1787241134343
+      }
+    ],
+    "24. Implement dashboard settings and configuration UI": [
+      {
+        "executionId": "94a28a68-b5c5-4936-a4bb-b6b2e82d57ac",
+        "chatSessionId": "sess_d2c01ca2-16b8-41a2-a17a-fa9314bfa41e",
+        "timestamp": 1787241134782
+      }
+    ],
+    "25. Checkpoint - Core dashboard UI complete": [
+      {
+        "executionId": "56277f77-48c2-4e3e-a65b-3af02a062728",
+        "chatSessionId": "sess_ef5f781f-ecb7-4b8b-86e9-be7c399555ef",
+        "timestamp": 1787243058913
+      }
+    ],
+    "26.1 Set up structured logging": [
+      {
+        "executionId": "b63acc91-d37e-4eb6-8964-6541f68d1f64",
+        "chatSessionId": "sess_a76e0588-4d23-49d5-bfb4-4d6cc3f49a02",
+        "timestamp": 1787245786974
+      },
+      {
+        "executionId": "b63acc91-d37e-4eb6-8964-6541f68d1f64",
+        "chatSessionId": "sess_a76e0588-4d23-49d5-bfb4-4d6cc3f49a02",
+        "timestamp": 1787247646086
+      }
+    ],
+    "26.2 Implement metrics collection": [
+      {
+        "executionId": "c509db0e-cb15-43f5-b6db-a3df7b3759b0",
+        "chatSessionId": "sess_b3c05648-95db-4cb0-be8b-f48a7ccb313f",
+        "timestamp": 1787247849514
+      },
+      {
+        "executionId": "a1be06be-5384-44bb-80af-a9d45b70d358",
+        "chatSessionId": "sess_b3c05648-95db-4cb0-be8b-f48a7ccb313f",
+        "timestamp": 1787252652039
+      }
+    ],
+    "26.3 Add distributed tracing": [
+      {
+        "executionId": "2f61e8b4-ba34-491e-99f0-e9aa64416749",
+        "chatSessionId": "sess_38df85b1-9a42-4cd3-a5cb-713e9c4f2cb5",
+        "timestamp": 1787252850779
+      },
+      {
+        "executionId": "2f61e8b4-ba34-491e-99f0-e9aa64416749",
+        "chatSessionId": "sess_38df85b1-9a42-4cd3-a5cb-713e9c4f2cb5",
+        "timestamp": 1787255781727
+      }
+    ],
+    "26.4 Implement health check endpoints": [
+      {
+        "executionId": "821b4aec-5805-49ef-9fb9-4e7c6dd39eec",
+        "chatSessionId": "sess_c90fa16f-90e1-41a0-a02f-2cda3d8f2ef5",
+        "timestamp": 1787256597694
+      },
+      {
+        "executionId": "821b4aec-5805-49ef-9fb9-4e7c6dd39eec",
+        "chatSessionId": "sess_c90fa16f-90e1-41a0-a02f-2cda3d8f2ef5",
+        "timestamp": 1787257030725
+      }
+    ],
+    "26. Implement observability and monitoring infrastructure": [
+      {
+        "executionId": "821b4aec-5805-49ef-9fb9-4e7c6dd39eec",
+        "chatSessionId": "sess_c90fa16f-90e1-41a0-a02f-2cda3d8f2ef5",
+        "timestamp": 1787257030806
+      }
+    ],
+    "26.5 Write tests for logging and monitoring": [
+      {
+        "executionId": "03c8e3d7-09ba-459d-a898-4a71103fdf10",
+        "chatSessionId": "sess_369e21f6-45bb-49e0-988d-d163ab065ccf",
+        "timestamp": 1787257332615
+      },
+      {
+        "executionId": "03c8e3d7-09ba-459d-a898-4a71103fdf10",
+        "chatSessionId": "sess_369e21f6-45bb-49e0-988d-d163ab065ccf",
+        "timestamp": 1787258157044
+      }
+    ],
+    "27.2 Implement data encryption": [
+      {
+        "executionId": "f2fa88ab-8fe7-4b4c-9629-667ac476be08",
+        "chatSessionId": "sess_0468df5f-58f7-4c45-af10-509464a6caa8",
+        "timestamp": 1787258420686
+      },
+      {
+        "executionId": "f2fa88ab-8fe7-4b4c-9629-667ac476be08",
+        "chatSessionId": "sess_0468df5f-58f7-4c45-af10-509464a6caa8",
+        "timestamp": 1787258425303
+      },
+      {
+        "executionId": "648c73d4-513b-464a-a163-babe89906c52",
+        "chatSessionId": "sess_89934d7f-821a-412f-8ae5-47926b6ab3b4",
+        "timestamp": 1787260834791
+      },
+      {
+        "executionId": "648c73d4-513b-464a-a163-babe89906c52",
+        "chatSessionId": "sess_89934d7f-821a-412f-8ae5-47926b6ab3b4",
+        "timestamp": 1787263292261
+      }
+    ],
+    "27.1 Add input validation and sanitization": [
+      {
+        "executionId": "f2fa88ab-8fe7-4b4c-9629-667ac476be08",
+        "chatSessionId": "sess_0468df5f-58f7-4c45-af10-509464a6caa8",
+        "timestamp": 1787258430307
+      },
+      {
+        "executionId": "f2fa88ab-8fe7-4b4c-9629-667ac476be08",
+        "chatSessionId": "sess_0468df5f-58f7-4c45-af10-509464a6caa8",
+        "timestamp": 1787259787188
+      }
+    ],
+    "27.3 Add CORS and security headers": [
+      {
+        "executionId": "648c73d4-513b-464a-a163-babe89906c52",
+        "chatSessionId": "sess_89934d7f-821a-412f-8ae5-47926b6ab3b4",
+        "timestamp": 1787260835199
+      },
+      {
+        "executionId": "648c73d4-513b-464a-a163-babe89906c52",
+        "chatSessionId": "sess_89934d7f-821a-412f-8ae5-47926b6ab3b4",
+        "timestamp": 1787263292761
+      }
+    ],
+    "27.4 Implement audit logging": [
+      {
+        "executionId": "648c73d4-513b-464a-a163-babe89906c52",
+        "chatSessionId": "sess_89934d7f-821a-412f-8ae5-47926b6ab3b4",
+        "timestamp": 1787260836591
+      },
+      {
+        "executionId": "648c73d4-513b-464a-a163-babe89906c52",
+        "chatSessionId": "sess_89934d7f-821a-412f-8ae5-47926b6ab3b4",
+        "timestamp": 1787263293479
+      }
+    ],
+    "27. Implement security hardening": [
+      {
+        "executionId": "648c73d4-513b-464a-a163-babe89906c52",
+        "chatSessionId": "sess_89934d7f-821a-412f-8ae5-47926b6ab3b4",
+        "timestamp": 1787263293592
+      }
+    ],
+    "27.5 Write security integration tests": [
+      {
+        "executionId": "a2743a2b-1ec5-4e8e-bcf9-92b825680539",
+        "chatSessionId": "sess_5cc86ae1-d924-43a0-ba4b-34b6cd1c76fc",
+        "timestamp": 1787263326503
+      },
+      {
+        "executionId": "13edb0d1-e16f-4328-90b6-9ca1dd9a0fc7",
+        "chatSessionId": "sess_13c1be24-1125-40d7-8131-302c73a408ec",
+        "timestamp": 1787278235939
+      }
+    ],
+    "28.1 Set up task queue infrastructure": [
+      {
+        "executionId": "6d876cc9-e4a9-48ef-b91e-ab9d54e72ea7",
+        "chatSessionId": "sess_6cec5f44-18a2-4cef-b2f1-bfe8c1e33127",
+        "timestamp": 1787269127041
+      },
+      {
+        "executionId": "6d876cc9-e4a9-48ef-b91e-ab9d54e72ea7",
+        "chatSessionId": "sess_6cec5f44-18a2-4cef-b2f1-bfe8c1e33127",
+        "timestamp": 1787269412389
+      }
+    ],
+    "28.2 Create background jobs": [
+      {
+        "executionId": "6d876cc9-e4a9-48ef-b91e-ab9d54e72ea7",
+        "chatSessionId": "sess_6cec5f44-18a2-4cef-b2f1-bfe8c1e33127",
+        "timestamp": 1787269417175
+      },
+      {
+        "executionId": "6d876cc9-e4a9-48ef-b91e-ab9d54e72ea7",
+        "chatSessionId": "sess_6cec5f44-18a2-4cef-b2f1-bfe8c1e33127",
+        "timestamp": 1787270784327
+      }
+    ],
+    "28.3 Add job monitoring and status tracking": [
+      {
+        "executionId": "6d876cc9-e4a9-48ef-b91e-ab9d54e72ea7",
+        "chatSessionId": "sess_6cec5f44-18a2-4cef-b2f1-bfe8c1e33127",
+        "timestamp": 1787269428944
+      },
+      {
+        "executionId": "6d876cc9-e4a9-48ef-b91e-ab9d54e72ea7",
+        "chatSessionId": "sess_6cec5f44-18a2-4cef-b2f1-bfe8c1e33127",
+        "timestamp": 1787270785122
+      }
+    ],
+    "28. Implement background job processing system": [
+      {
+        "executionId": "6d876cc9-e4a9-48ef-b91e-ab9d54e72ea7",
+        "chatSessionId": "sess_6cec5f44-18a2-4cef-b2f1-bfe8c1e33127",
+        "timestamp": 1787270785228
+      }
+    ],
+    "28.4 Write integration tests for background jobs": [
+      {
+        "executionId": "3ed1c5b3-14e5-4159-a9ad-c79ecf7ab301",
+        "chatSessionId": "sess_eb953102-de8b-47b3-a59b-6cce96e16352",
+        "timestamp": 1787271174563
+      },
+      {
+        "executionId": "3ed1c5b3-14e5-4159-a9ad-c79ecf7ab301",
+        "chatSessionId": "sess_eb953102-de8b-47b3-a59b-6cce96e16352",
+        "timestamp": 1787272256844
+      }
+    ],
+    "29.1 Add caching layer": [
+      {
+        "executionId": "56894bcf-af11-4643-8030-e92f7397e7ee",
+        "chatSessionId": "sess_bcfa05a1-6400-42a1-8e12-f42971dc89dd",
+        "timestamp": 1787272831881
+      },
+      {
+        "executionId": "56894bcf-af11-4643-8030-e92f7397e7ee",
+        "chatSessionId": "sess_bcfa05a1-6400-42a1-8e12-f42971dc89dd",
+        "timestamp": 1787273695865
+      }
+    ],
+    "29.2 Optimize database queries": [
+      {
+        "executionId": "b809fe80-dca5-4965-b803-1ec357d480dc",
+        "chatSessionId": "sess_9914a92d-da2a-4a09-bdd4-85568a2cd3b6",
+        "timestamp": 1787274122682
+      },
+      {
+        "executionId": "b809fe80-dca5-4965-b803-1ec357d480dc",
+        "chatSessionId": "sess_9914a92d-da2a-4a09-bdd4-85568a2cd3b6",
+        "timestamp": 1787274769656
+      }
+    ],
+    "29.3 Implement concurrent request handling": [
+      {
+        "executionId": "8ec320ef-fc5c-4a01-b103-a2d06f0e0956",
+        "chatSessionId": "sess_07f4b29d-f67f-4bdc-bc90-f1503eeade38",
+        "timestamp": 1787275709491
+      }
+    ],
+    "29. Implement performance optimizations": [
+      {
+        "executionId": "8ec320ef-fc5c-4a01-b103-a2d06f0e0956",
+        "chatSessionId": "sess_07f4b29d-f67f-4bdc-bc90-f1503eeade38",
+        "timestamp": 1787275709618
+      }
+    ],
+    "30. Checkpoint - Production readiness features complete": [
+      {
+        "executionId": "13edb0d1-e16f-4328-90b6-9ca1dd9a0fc7",
+        "chatSessionId": "sess_13c1be24-1125-40d7-8131-302c73a408ec",
+        "timestamp": 1787278252413
+      },
+      {
+        "executionId": "13edb0d1-e16f-4328-90b6-9ca1dd9a0fc7",
+        "chatSessionId": "sess_13c1be24-1125-40d7-8131-302c73a408ec",
+        "timestamp": 1787279132142
+      }
+    ],
+    "31.1 Create production Docker configurations": [
+      {
+        "executionId": "acee3303-306d-41da-b7f3-55599458a7d8",
+        "chatSessionId": "sess_fc652eb1-3654-4cd5-b5b3-40df4ea1d1c9",
+        "timestamp": 1787279343971
+      },
+      {
+        "executionId": "a5ab039b-41d7-402f-a05e-9d282a356017",
+        "chatSessionId": "sess_c62906da-71bd-4506-bfdb-97ae7d898b95",
+        "timestamp": 1787281603775
+      },
+      {
+        "executionId": "a5ab039b-41d7-402f-a05e-9d282a356017",
+        "chatSessionId": "sess_c62906da-71bd-4506-bfdb-97ae7d898b95",
+        "timestamp": 1787281958689
+      }
+    ],
+    "31.2 Create AWS deployment infrastructure": [
+      {
+        "executionId": "acee3303-306d-41da-b7f3-55599458a7d8",
+        "chatSessionId": "sess_fc652eb1-3654-4cd5-b5b3-40df4ea1d1c9",
+        "timestamp": 1787279344612
+      },
+      {
+        "executionId": "a5ab039b-41d7-402f-a05e-9d282a356017",
+        "chatSessionId": "sess_c62906da-71bd-4506-bfdb-97ae7d898b95",
+        "timestamp": 1787281604829
+      },
+      {
+        "executionId": "a5ab039b-41d7-402f-a05e-9d282a356017",
+        "chatSessionId": "sess_c62906da-71bd-4506-bfdb-97ae7d898b95",
+        "timestamp": 1787281959285
+      }
+    ],
+    "31.3 Configure production environment variables": [
+      {
+        "executionId": "acee3303-306d-41da-b7f3-55599458a7d8",
+        "chatSessionId": "sess_fc652eb1-3654-4cd5-b5b3-40df4ea1d1c9",
+        "timestamp": 1787279345286
+      },
+      {
+        "executionId": "a5ab039b-41d7-402f-a05e-9d282a356017",
+        "chatSessionId": "sess_c62906da-71bd-4506-bfdb-97ae7d898b95",
+        "timestamp": 1787281605166
+      },
+      {
+        "executionId": "a5ab039b-41d7-402f-a05e-9d282a356017",
+        "chatSessionId": "sess_c62906da-71bd-4506-bfdb-97ae7d898b95",
+        "timestamp": 1787281960570
+      }
+    ],
+    "31. Create deployment configurations": [
+      {
+        "executionId": "a5ab039b-41d7-402f-a05e-9d282a356017",
+        "chatSessionId": "sess_c62906da-71bd-4506-bfdb-97ae7d898b95",
+        "timestamp": 1787281543956
+      },
+      {
+        "executionId": "a5ab039b-41d7-402f-a05e-9d282a356017",
+        "chatSessionId": "sess_c62906da-71bd-4506-bfdb-97ae7d898b95",
+        "timestamp": 1787281960705
+      }
+    ],
+    "32.1 Write API documentation": [
+      {
+        "executionId": "4a47c01b-cac4-49f0-8374-1a390f0d4928",
+        "chatSessionId": "sess_2eebac73-7cd8-468a-b3f4-cee89367fc17",
+        "timestamp": 1787282013438
+      },
+      {
+        "executionId": "4a47c01b-cac4-49f0-8374-1a390f0d4928",
+        "chatSessionId": "sess_2eebac73-7cd8-468a-b3f4-cee89367fc17",
+        "timestamp": 1787286187966
+      }
+    ],
+    "32.2 Create deployment guide": [
+      {
+        "executionId": "4a47c01b-cac4-49f0-8374-1a390f0d4928",
+        "chatSessionId": "sess_2eebac73-7cd8-468a-b3f4-cee89367fc17",
+        "timestamp": 1787282013624
+      },
+      {
+        "executionId": "4a47c01b-cac4-49f0-8374-1a390f0d4928",
+        "chatSessionId": "sess_2eebac73-7cd8-468a-b3f4-cee89367fc17",
+        "timestamp": 1787286188415
+      }
+    ],
+    "32.3 Write business owner user guide": [
+      {
+        "executionId": "4a47c01b-cac4-49f0-8374-1a390f0d4928",
+        "chatSessionId": "sess_2eebac73-7cd8-468a-b3f4-cee89367fc17",
+        "timestamp": 1787282014074
+      },
+      {
+        "executionId": "4a47c01b-cac4-49f0-8374-1a390f0d4928",
+        "chatSessionId": "sess_2eebac73-7cd8-468a-b3f4-cee89367fc17",
+        "timestamp": 1787286189261
+      }
+    ],
+    "32. Create comprehensive documentation": [
+      {
+        "executionId": "4a47c01b-cac4-49f0-8374-1a390f0d4928",
+        "chatSessionId": "sess_2eebac73-7cd8-468a-b3f4-cee89367fc17",
+        "timestamp": 1787286189361
+      }
+    ],
+    "33.1 Execute all unit and integration tests": [
+      {
+        "executionId": "82d3ee83-dae0-47fa-afb4-10f6eed3c290",
+        "chatSessionId": "sess_c6e28c10-0d9b-4079-b79f-82996cbad672",
+        "timestamp": 1787286386732
+      },
+      {
+        "executionId": "79f41c57-6e47-4319-94cd-b04fe7d9cafe",
+        "chatSessionId": "sess_b296352b-f290-4e26-a47f-d655dcccd93a",
+        "timestamp": 1787289029338
+      }
+    ],
+    "33.2 Perform end-to-end testing": [
+      {
+        "executionId": "79f41c57-6e47-4319-94cd-b04fe7d9cafe",
+        "chatSessionId": "sess_b296352b-f290-4e26-a47f-d655dcccd93a",
+        "timestamp": 1787312511495
+      },
+      {
+        "executionId": "4129d3f4-8815-47c8-8a55-44679e6af501",
+        "chatSessionId": "sess_b296352b-f290-4e26-a47f-d655dcccd93a",
+        "timestamp": 1787318322090
+      }
+    ],
+    "33.3 Conduct security review": [
+      {
+        "executionId": "79f41c57-6e47-4319-94cd-b04fe7d9cafe",
+        "chatSessionId": "sess_b296352b-f290-4e26-a47f-d655dcccd93a",
+        "timestamp": 1787312512027
+      },
+      {
+        "executionId": "4129d3f4-8815-47c8-8a55-44679e6af501",
+        "chatSessionId": "sess_b296352b-f290-4e26-a47f-d655dcccd93a",
+        "timestamp": 1787318327519
+      }
+    ],
+    "33. Run comprehensive test suite and final validation": [
+      {
+        "executionId": "4129d3f4-8815-47c8-8a55-44679e6af501",
+        "chatSessionId": "sess_b296352b-f290-4e26-a47f-d655dcccd93a",
+        "timestamp": 1787318328232
+      }
+    ],
+    "34. Final checkpoint - System ready for deployment": [
+      {
+        "executionId": "4129d3f4-8815-47c8-8a55-44679e6af501",
+        "chatSessionId": "sess_b296352b-f290-4e26-a47f-d655dcccd93a",
+        "timestamp": 1787318333220
+      },
+      {
+        "executionId": "5bd94fbd-e5aa-41eb-bcbf-7d16165b1925",
+        "chatSessionId": "sess_6868e298-093c-4d23-92e9-df4b0c7831fb",
+        "timestamp": 1787321707656
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+# =============================================================================
+# Stage 1 — deps
+# Install production Node dependencies separately so the cache is reused
+# whenever only source files change.
+# Build context: apps/web
+# =============================================================================
+FROM node:20-alpine AS deps
+
+WORKDIR /app
+
+# Copy only the manifests to maximise layer caching
+COPY package.json package-lock.json* ./
+
+# Install production dependencies
+RUN npm ci --only=production
+
+# =============================================================================
+# Stage 2 — builder
+# Full build with all devDependencies, then produce the Next.js standalone
+# output which bundles everything the runtime needs.
+# =============================================================================
+FROM node:20-alpine AS builder
+
+WORKDIR /app
+
+# Copy production node_modules from the deps stage
+COPY --from=deps /app/node_modules ./node_modules
+
+# Copy the entire app source
+COPY . .
+
+ENV NODE_ENV=production \
+    NEXT_TELEMETRY_DISABLED=1
+
+# next.config.js already sets output: 'standalone' — the build emits
+# .next/standalone, which is a self-contained server bundle.
+RUN npm run build
+
+# =============================================================================
+# Stage 3 — runner
+# Minimal Alpine image with only the standalone Next.js output.
+# =============================================================================
+FROM node:20-alpine AS runner
+
+WORKDIR /app
+
+ENV NODE_ENV=production \
+    NEXT_TELEMETRY_DISABLED=1 \
+    PORT=3000 \
+    HOSTNAME="0.0.0.0"
+
+# Non-root user for security
+RUN addgroup --gid 1001 nodejs \
+    && adduser --disabled-password --gecos "" --uid 1001 --ingroup nodejs nextjs
+
+# The standalone output includes its own node_modules copy and a server.js
+# entry point — copy it together with the static assets and public folder.
+COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
+COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
+COPY --from=builder --chown=nextjs:nodejs /app/public ./public
+
+USER nextjs
+
+EXPOSE 3000
+
+# Liveness probe via the built-in Next.js health route or a lightweight wget
+HEALTHCHECK --interval=30s --timeout=10s --start-period=30s --retries=3 \
+    CMD wget -qO- http://localhost:3000/api/health 2>/dev/null || wget -qO- http://localhost:3000/ 2>/dev/null || exit 1
+
+# next.config.js sets output: 'standalone', so Next.js emits server.js
+CMD ["node", "server.js"]

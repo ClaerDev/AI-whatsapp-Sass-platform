@@ -1,0 +1,125 @@
+# Production Docker Compose override
+#
+# Usage: docker-compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+#
+# This override:
+#   - Adds the nginx reverse proxy with TLS 1.2+ enforcement (Requirement 16.1)
+#   - Exposes only ports 80 and 443 publicly (http auto-redirects to https)
+#   - Disables debug mode and reload in the API container
+#   - Enables PostgreSQL SSL and sets production connection settings
+#   - Locks down worker service for production (no host ports, no code volumes)
+#
+# Requirements: 16.1, 16.2, 10.3
+
+version: '3.8'
+
+services:
+
+  # --------------------------------------------------------------------------
+  # Nginx reverse proxy — TLS termination and HTTP→HTTPS redirect
+  # --------------------------------------------------------------------------
+  nginx:
+    image: nginx:1.25-alpine
+    container_name: ai-receptionist-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./infra/nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./infra/nginx/certs:/etc/nginx/certs:ro
+      - certbot_webroot:/var/www/certbot:ro
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - ai-receptionist-network
+    environment:
+      - DOMAIN_NAME=${DOMAIN_NAME:-localhost}
+    healthcheck:
+      test: ["CMD", "nginx", "-t"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # --------------------------------------------------------------------------
+  # PostgreSQL — production settings (encryption at rest via pgcrypto / OS)
+  # --------------------------------------------------------------------------
+  postgres:
+    environment:
+      # In production, use AWS RDS with storage encryption enabled at the
+      # infrastructure level (see infra/ENCRYPTION.md).
+      # For self-hosted setups, enable transparent data encryption (TDE) or
+      # use pgcrypto extension for column-level encryption.
+      POSTGRES_SSL: "on"
+      # Connection parameters tuned for production workloads
+      POSTGRES_MAX_CONNECTIONS: "100"
+    command: >
+      postgres
+      -c ssl=on
+      -c ssl_cert_file=/etc/ssl/certs/ssl-cert-snakeoil.pem
+      -c ssl_key_file=/etc/ssl/private/ssl-cert-snakeoil.key
+      -c log_min_duration_statement=1000
+      -c log_connections=on
+      -c log_disconnections=on
+      -c shared_preload_libraries=pg_stat_statements
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./infra/init-db.sql:/docker-entrypoint-initdb.d/init-db.sql
+    # In production, do NOT expose port 5432 publicly
+    ports: []
+
+  # --------------------------------------------------------------------------
+  # FastAPI — production settings
+  # --------------------------------------------------------------------------
+  api:
+    environment:
+      DEBUG: "False"
+      ENVIRONMENT: production
+      # Force HTTPS redirects from the application layer as defence-in-depth
+      FORCE_HTTPS: "True"
+      # Tells FastAPI it is behind a trusted proxy (nginx)
+      TRUSTED_PROXY_IPS: "nginx"
+      # Stronger connection pool for production load
+      DATABASE_POOL_SIZE: "20"
+      DATABASE_MAX_OVERFLOW: "10"
+    # Do not bind port 8000 to the host — only nginx should reach the API
+    ports: []
+    # No volume mount — run from the baked image (no code reload)
+    volumes: []
+    command: >
+      uvicorn app.main:app
+      --host 0.0.0.0
+      --port 8000
+      --workers 4
+      --proxy-headers
+      --forwarded-allow-ips "*"
+
+  # --------------------------------------------------------------------------
+  # ARQ background worker — production settings
+  # --------------------------------------------------------------------------
+  worker:
+    environment:
+      DEBUG: "False"
+      ENVIRONMENT: production
+    # No host port binding needed for workers
+    ports: []
+    # No volume mount — run from the baked image
+    volumes: []
+    command: python worker_main.py
+    restart: unless-stopped
+
+  # --------------------------------------------------------------------------
+  # Frontend — production build (Next.js standalone)
+  # --------------------------------------------------------------------------
+  web:
+    environment:
+      NODE_ENV: production
+      NEXT_PUBLIC_API_URL: https://${DOMAIN_NAME:-localhost}
+    ports: []
+    volumes: []
+    command: node server.js
+
+volumes:
+  certbot_webroot:
+    driver: local
